@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.22)
+project(GLFWExample C)
+find_package(glfw3 CONFIG REQUIRED)
+add_executable(GLFWTEST.EXE main.c)
+target_link_libraries(GLFWTEST.EXE PRIVATE glfw)
